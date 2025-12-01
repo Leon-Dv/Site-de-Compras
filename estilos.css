@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Cabeçalho no alto da página. */
+.cabecalho {
+    display: grid;
+    height: 80px;
+    background-color: rgb(255, 200, 200);
+    grid-template-columns: 1fr 2fr 1fr;
+}
+
+/* Imagem do logotipo da loja */
+.logotipo {
+    height: 80px;
+    margin-left: 30px;
+}
+
+/* Div que contém o campo de pesquisa e o ícone do carrinho. */
+.controles {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
+/* Div que contém o carrinho de compras. */
+.container-carrinho-compras {
+    display: inline;
+    width: fit-content;
+    margin-right: 30px;
+    margin-left: 30px;
+}
+
+/* Ícone do carrinho de compras. */
+.icone-carrinho-compras {
+    height: 30px;
+    cursor: pointer; /* Faz o cursor do mouse aparecer como a mãozinha apontando. */
+}
+
+/* Contagem de itens que aparece ao lado do carrinho. */
+.contagem-carrinho {
+    background-color: darkred;
+    color: white;
+    border-radius: 50%;
+    padding: 0px 2px;
+    font-size: 0.7em;
+}
+
+/* Campo de pesquisa no alto da página. */
+.input-pesquisa {
+    padding: 5px;
+    padding-left: 40px; /* Importante esse espaço para que o texto digitado não fique sobre a lupa. */
+    border-radius: 8px;
+    background-image: url('img/lupa.png'); /* Imagem da lupa que aparece no canto do input. */
+    background-repeat: no-repeat;
+    background-position: 10px center;
+    background-size: 20px; /* Tamanho da lupa no input. */
+}
+
+/* Main com os cards. */
+.conteudo {
+    display: flex;
+    flex-wrap: wrap; /* "Quebra linha" de cards com não há espaço na linha. */
+    justify-content: center; /* Centraliza a lista de cards na página. */
+    padding: 50px;
+}
+
+/* Card com cada roupa. */
+.card{
+    width: 200px;
+    position: relative;
+    padding: 10px;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+/* Foto da roupa dentro do card. */
+.foto-roupa {
+    width: 100%; /* Ocupa toda a largura do card. */
+}
+
+/* Parágrafo com o preço da roupa dentro do card. */
+.preco-roupa {
+    font-weight: bold;
+    font-size: 1.2em; /* A unidade "em" tem relação com o tamanho do texto. 
+                         A medida aqui manda o texto ficar 20% maior do que o 
+                         normal na página. */
+}
+
+/* Botão "Adicionar ao carrinho "*/
+.btn-comprar {
+    display: block; /* Faz o botão ser tratado como elemento de bloco. */
+    color: white;
+    font-weight: bold;
+    margin: auto; /* Centraliza o botão dentro do div */
+    margin-top: 10px;
+    background-color: rgb(175,114,133);
+    border-radius: 10px; /* Bordas arredondadas. */
+    padding: 5px;
+    cursor: pointer; /* Faz o cursor do mouse aparecer como a mãozinha apontando. */
+}
+
+/* Marca que aparece nos produtos em oferta. */
+.marca-oferta {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+ 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+ 
+    border-radius: 50%;
+    background-color: green;
+    color: white;
+    font-size: 0.8em;
+}
+
+#painel-carrinho {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+}
+
+#painel-carrinho h1 {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+#painel-carrinho table {
+    width: calc(100% - 100px);
+    margin: auto;
+}
+
+#painel-carrinho table thead, tfoot {
+    background-color: lightgray;
+}
+
+#painel-carrinho table th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+#painel-carrinho table input {
+    padding: 5px;
+}
+
+#painel-carrinho button {
+    display: block;
+    width: fit-content;
+    padding: 10px;
+    margin: auto;
+    margin-top: 50px;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+}

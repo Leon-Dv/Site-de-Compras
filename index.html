@@ -1,0 +1,51 @@
+<html lang="pt-BR">
+    <head>
+        <title>IFashion Moda Feminina</title>
+        <link rel="stylesheet" href="estilos.css"/>
+    </head>
+    <body>
+
+        <header class="cabecalho">
+            <img class="logotipo" src="img/logo.png"/>
+            <div class="titulo">
+            </div>
+            <div class="controles">
+                <input id="input-pesquisa" type="text" class="input-pesquisa" placeholder="Pesquisar"/>
+                <div class="container-carrinho-compras">
+                    <img id="icone-carrinho" class="icone-carrinho-compras" src="img/carrinho-de-compras.png"/>
+                    <span id="contagem-carrinho" class="contagem-carrinho">0</span>
+                </div>
+            </div>
+        </header>
+        
+        <main id="lista-roupas" class="conteudo">
+        </main>
+
+        <div id="painel-carrinho">
+            <h1>Seu Carrinho</h1>
+            <table>
+                <thead>
+                    <th>#</th>
+                    <th>Produto</th>
+                    <th>Preço</th>
+                    <th>Quantidade</th>
+                    <th>Subtotal</th>
+                </thead>
+                <tbody id="conteudo-carrinho">
+
+                </tbody>
+                <tfoot>
+                    <th>&nbsp;</th>
+                    <th>&nbsp;</th>
+                    <th>&nbsp;</th>
+                    <th>TOTAL</th>
+                    <th id="total-compra"></th>
+                </tfoot>
+            </table>
+            <button id="btn-fechar">Fechar</button>
+        </div>
+
+        <script src="scripts/dados.js"></script>
+        <script src="scripts/principal.js"></script>
+    </body>
+</html>
